@@ -1,5 +1,3 @@
-#### keybindings
-
 ## File and Directory Management
 | Mode   | Keybinding             | Action                              |
 |--------|------------------------|-------------------------------------|
